@@ -1,0 +1,3 @@
+carrinho = []
+
+# tá em produção!!
