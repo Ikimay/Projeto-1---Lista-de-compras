@@ -1,3 +1,5 @@
-carrinho = []
+import Funcoes
 
-# tá em produção!!
+
+carrinho = []
+Funcoes.menu(carrinho)

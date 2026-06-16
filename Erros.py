@@ -1,6 +1,7 @@
-def verificar_int(x):
+def verificar_int(texto):
     while True:
         try:
-            x is not int
-        except:
+            x = int(input(texto).strip())
+            return x
+        except ValueError:
             print("Por favor, informe um valor valido!")
